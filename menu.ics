@@ -2,143 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:menu_scraper
 BEGIN:VEVENT
-UID:combined-20261102-44c7890b-f7c6-446b-9aa1-7f61740f53fb
-DTSTAMP:20261102T060000Z
-DTSTART;TZID=America/New_York:20261102T070000
-DTEND;TZID=America/New_York:20261102T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Egg & Cheese Bagel Sandwich
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261104-431830f6-f5d9-4eef-8102-484fa98f0fcf
-DTSTAMP:20261104T060000Z
-DTSTART;TZID=America/New_York:20261104T070000
-DTEND;TZID=America/New_York:20261104T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Buttermilk Pancakes\n\nHolbrook Middle High School: Buttermilk Pancakes
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261105-0b31692a-dca7-429d-b911-8ecf7150ad35
-DTSTAMP:20261105T060000Z
-DTSTART;TZID=America/New_York:20261105T070000
-DTEND;TZID=America/New_York:20261105T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Strawberry Cream Cheese Stuffed Bagel\n\nHolbrook Middle High School: Strawberry Cream Cheese Stuffed Bagel
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261106-7517dc5c-541c-4770-b48d-88c57ba6c649
-DTSTAMP:20261106T060000Z
-DTSTART;TZID=America/New_York:20261106T070000
-DTEND;TZID=America/New_York:20261106T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Turkey Sausage Biscuit Sandwich\n\nHolbrook Middle High School: Turkey Sausage Biscuit Sandwich
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261109-7e73ff69-ff1d-45f2-9e18-f1201c4f10ab
-DTSTAMP:20261109T060000Z
-DTSTART;TZID=America/New_York:20261109T070000
-DTEND;TZID=America/New_York:20261109T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Whole Grain Waffles
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261110-f38ea015-ed8e-433b-8ffc-c45d7b99bc2c
-DTSTAMP:20261110T060000Z
-DTSTART;TZID=America/New_York:20261110T070000
-DTEND;TZID=America/New_York:20261110T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Sunbutter & Jelly Pancake Sandwich\n\nHolbrook Middle High School: Iced Cinnamon Roll
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261112-59f8c9be-b7f4-4bc2-9091-ae47897a3128
-DTSTAMP:20261112T060000Z
-DTSTART;TZID=America/New_York:20261112T070000
-DTEND;TZID=America/New_York:20261112T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Whole Grain French Toast Sticks\n\nHolbrook Middle High School: Whole Grain French Toast Sticks
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261113-c828511d-7c84-4e2a-a8a8-8048dc25467e
-DTSTAMP:20261113T060000Z
-DTSTART;TZID=America/New_York:20261113T070000
-DTEND;TZID=America/New_York:20261113T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Bacon Scramble Breakfast Pizza\n\nHolbrook Middle High School: Bacon Scramble Breakfast Pizza
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261116-1f2f4b46-f358-4b73-91a5-6d3976bc1fd7
-DTSTAMP:20261116T060000Z
-DTSTART;TZID=America/New_York:20261116T070000
-DTEND;TZID=America/New_York:20261116T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Whole Grain Waffles
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261117-5db5554b-eca6-4193-9eac-b474dfd55f95
-DTSTAMP:20261117T060000Z
-DTSTART;TZID=America/New_York:20261117T070000
-DTEND;TZID=America/New_York:20261117T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Sunbutter & Jelly Pancake Sandwich\n\nHolbrook Middle High School: Mini Cinnis
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261118-4af34a7e-2837-4378-8f44-f2ae80599d6f
-DTSTAMP:20261118T060000Z
-DTSTART;TZID=America/New_York:20261118T070000
-DTEND;TZID=America/New_York:20261118T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Strawberry Cream Cheese Stuffed Bagel\n\nHolbrook Middle High School: Egg & Cheese Bagel Sandwich
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261119-0491a639-5ab5-455b-91ae-8c4042a87d8d
-DTSTAMP:20261119T060000Z
-DTSTART;TZID=America/New_York:20261119T070000
-DTEND;TZID=America/New_York:20261119T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Whole Grain French Toast Sticks\n\nHolbrook Middle High School: Whole Grain French Toast Sticks
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261120-2496de9c-e944-4ddc-9fd6-e4918bc26518
-DTSTAMP:20261120T060000Z
-DTSTART;TZID=America/New_York:20261120T070000
-DTEND;TZID=America/New_York:20261120T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Biscuit, Egg & Potato Breakfast Bowl\n\nHolbrook Middle High School: Biscuit, Egg & Potato Breakfast Bowl
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261123-cad994d9-d5e9-4542-bc9d-f6b4c71d57d6
-DTSTAMP:20261123T060000Z
-DTSTART;TZID=America/New_York:20261123T070000
-DTEND;TZID=America/New_York:20261123T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Whole Grain Waffles
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261124-7540bb1e-f13a-4e41-a67f-71142f8dc643
-DTSTAMP:20261124T060000Z
-DTSTART;TZID=America/New_York:20261124T070000
-DTEND;TZID=America/New_York:20261124T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Sunbutter & Jelly Pancake Sandwich\n\nHolbrook Middle High School: Bacon, Egg, & Cheese Bagel
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261125-353f5286-ca73-484f-8896-1b4d048b06ac
-DTSTAMP:20261125T060000Z
-DTSTART;TZID=America/New_York:20261125T070000
-DTEND;TZID=America/New_York:20261125T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Strawberry Cream Cheese Stuffed Bagel\n\nHolbrook Middle High School: Strawberry Cream Cheese Stuffed Bagel
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261130-4602edc4-2f20-42e1-8864-b3fd4b57c79d
-DTSTAMP:20261130T060000Z
-DTSTART;TZID=America/New_York:20261130T070000
-DTEND;TZID=America/New_York:20261130T073000
-SUMMARY:School Breakfast
-DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Whole Grain Waffles
-END:VEVENT
-BEGIN:VEVENT
-UID:combined-20261201-c6a3d876-1e16-486c-90a8-0a4090c787a2
+UID:combined-20261201-ec0032a2-55b5-4754-9137-0f142f8f1483
 DTSTAMP:20261201T060000Z
 DTSTART;TZID=America/New_York:20261201T070000
 DTEND;TZID=America/New_York:20261201T073000
@@ -146,7 +10,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Sunbutter & Jelly Pancake Sandwich\n\nHolbrook Middle High School: Iced Cinnamon Roll
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261202-c5e996f1-70be-4c45-9fd9-87df3a812c9e
+UID:combined-20261202-16a3f807-bc13-4f35-904a-72e17b23b949
 DTSTAMP:20261202T060000Z
 DTSTART;TZID=America/New_York:20261202T070000
 DTEND;TZID=America/New_York:20261202T073000
@@ -154,7 +18,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Strawberry Cream Cheese Stuffed Bagel\n\nHolbrook Middle High School: Turkey Sausage & Egg Breakfast Bagel
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261203-425befc2-9de8-477c-b7b9-cbd34faeffa7
+UID:combined-20261203-e8ef750b-7c19-4546-a350-6de588da2add
 DTSTAMP:20261203T060000Z
 DTSTART;TZID=America/New_York:20261203T070000
 DTEND;TZID=America/New_York:20261203T073000
@@ -162,7 +26,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Whole Grain French Toast Sticks\n\nHolbrook Middle High School: Whole Grain French Toast Sticks
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261204-62e4332b-6703-4305-93af-1f49e73d3b9a
+UID:combined-20261204-99eb2736-0c23-49a7-af83-f9db2cdb0d5e
 DTSTAMP:20261204T060000Z
 DTSTART;TZID=America/New_York:20261204T070000
 DTEND;TZID=America/New_York:20261204T073000
@@ -170,7 +34,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Bacon Scramble Breakfast Pizza\n\nHolbrook Middle High School: Egg & Hash Brown Quesadilla
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261207-6ce98a72-ece3-4431-bf99-f3262e35b33d
+UID:combined-20261207-2a1054b0-95a0-49de-ba95-487854f91c1b
 DTSTAMP:20261207T060000Z
 DTSTART;TZID=America/New_York:20261207T070000
 DTEND;TZID=America/New_York:20261207T073000
@@ -178,7 +42,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Whole Grain Waffles
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261208-7ccda698-cdd3-4e1c-b46f-a120bba4e328
+UID:combined-20261208-a34c494a-1e7c-4abb-a447-816e89998669
 DTSTAMP:20261208T060000Z
 DTSTART;TZID=America/New_York:20261208T070000
 DTEND;TZID=America/New_York:20261208T073000
@@ -186,7 +50,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Sunbutter & Jelly Pancake Sandwich\n\nHolbrook Middle High School: Iced Cinnamon Roll
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261209-798451fb-08ce-4fa1-aff3-37753d9de8eb
+UID:combined-20261209-bb524245-c04f-4bb0-a5f2-3f2fffd1e7dd
 DTSTAMP:20261209T060000Z
 DTSTART;TZID=America/New_York:20261209T070000
 DTEND;TZID=America/New_York:20261209T073000
@@ -194,7 +58,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Strawberry Cream Cheese Stuffed Bagel\n\nHolbrook Middle High School: Strawberry Cream Cheese Stuffed Bagel
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261210-a3240332-e2fe-43c4-9a96-df5d0b05920d
+UID:combined-20261210-67900fb5-4884-48a6-93b3-a647318c97e7
 DTSTAMP:20261210T060000Z
 DTSTART;TZID=America/New_York:20261210T070000
 DTEND;TZID=America/New_York:20261210T073000
@@ -202,7 +66,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Whole Grain French Toast Sticks\n\nHolbrook Middle High School: Whole Grain French Toast Sticks
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261211-47c52ec4-f347-4def-b7a4-b61624086eed
+UID:combined-20261211-64eede26-c057-4b73-87bf-32cdd9810836
 DTSTAMP:20261211T060000Z
 DTSTART;TZID=America/New_York:20261211T070000
 DTEND;TZID=America/New_York:20261211T073000
@@ -210,7 +74,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Bacon Scramble Breakfast Pizza\n\nHolbrook Middle High School: Bacon Scramble Breakfast Pizza
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261214-eb5a3a51-75ad-42b1-8074-4cf219afe185
+UID:combined-20261214-db069283-4074-4063-95d7-2713b304843c
 DTSTAMP:20261214T060000Z
 DTSTART;TZID=America/New_York:20261214T070000
 DTEND;TZID=America/New_York:20261214T073000
@@ -218,7 +82,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Whole Grain Waffles
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261215-1121ac6d-c48b-49fb-9e3c-8d23ae537aad
+UID:combined-20261215-ec4baad0-354d-4cbe-856f-d042b6fdcf03
 DTSTAMP:20261215T060000Z
 DTSTART;TZID=America/New_York:20261215T070000
 DTEND;TZID=America/New_York:20261215T073000
@@ -226,7 +90,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Sunbutter & Jelly Pancake Sandwich\n\nHolbrook Middle High School: Mini Cinnis
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261216-86de5105-f1fc-47e8-9ba7-dd56fd58bde5
+UID:combined-20261216-977b3f82-6796-4a27-ad07-0771eb341402
 DTSTAMP:20261216T060000Z
 DTSTART;TZID=America/New_York:20261216T070000
 DTEND;TZID=America/New_York:20261216T073000
@@ -234,7 +98,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Strawberry Cream Cheese Stuffed Bagel\n\nHolbrook Middle High School: Egg & Cheese Bagel Sandwich
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261217-3491096b-1ab7-4418-921d-72057ae9f372
+UID:combined-20261217-4e1cd1a5-c0c3-438e-b93d-c02eb75f4c5f
 DTSTAMP:20261217T060000Z
 DTSTART;TZID=America/New_York:20261217T070000
 DTEND;TZID=America/New_York:20261217T073000
@@ -242,7 +106,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Whole Grain French Toast Sticks\n\nHolbrook Middle High School: Whole Grain French Toast Sticks
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261218-b1bc9b2d-e6ef-4a07-a042-f6ebf859ea89
+UID:combined-20261218-1d2c1092-9f1d-4250-8a1f-b4bd0ba170e2
 DTSTAMP:20261218T060000Z
 DTSTART;TZID=America/New_York:20261218T070000
 DTEND;TZID=America/New_York:20261218T073000
@@ -250,7 +114,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Biscuit, Egg & Potato Breakfast Bowl\n\nHolbrook Middle High School: Biscuit, Egg & Potato Breakfast Bowl
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261221-b4122716-2158-4cdb-b53c-a584e0d423b7
+UID:combined-20261221-39192d7e-2adc-46c0-99d7-1cbfab65ca1e
 DTSTAMP:20261221T060000Z
 DTSTART;TZID=America/New_York:20261221T070000
 DTEND;TZID=America/New_York:20261221T073000
@@ -258,7 +122,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Blueberry Bash Waffles\n\nHolbrook Middle High School: Whole Grain Waffles
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261222-f234f185-a66c-4bd5-86c5-772d22d53ec2
+UID:combined-20261222-818c2f68-48eb-4307-9859-8eb50e65a9ac
 DTSTAMP:20261222T060000Z
 DTSTART;TZID=America/New_York:20261222T070000
 DTEND;TZID=America/New_York:20261222T073000
@@ -266,7 +130,7 @@ SUMMARY:School Breakfast
 DESCRIPTION:JFK Elementary: Sunbutter & Jelly Pancake Sandwich\n\nHolbrook Middle High School: Bacon, Egg, & Cheese Bagel
 END:VEVENT
 BEGIN:VEVENT
-UID:combined-20261223-e84a5350-015e-43eb-86ac-98a3285b06ff
+UID:combined-20261223-c951932b-e9f8-48d1-84fe-3c52418d06e0
 DTSTAMP:20261223T060000Z
 DTSTART;TZID=America/New_York:20261223T070000
 DTEND;TZID=America/New_York:20261223T073000
